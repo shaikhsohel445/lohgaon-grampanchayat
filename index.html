@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ग्रामपंचायत लोहगाव | Gram Panchayat Lohgaon</title>
+    <link rel="icon" type="image/svg+xml" href="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/1200px-Google_%22G%22_logo.svg.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Top Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="nav-brand">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/1200px-Google_%22G%22_logo.svg.png" alt="Logo" class="logo">
+                <div class="brand-text">
+                    <h1 class="brand-title" data-mr="ग्रामपंचायत लोहगाव" data-en="Gram Panchayat Lohgaon">ग्रामपंचायत लोहगाव</h1>
+                    <p class="brand-subtitle" data-mr="ता. परभणी, जि. परभणी, महाराष्ट्र" data-en="Tal. Parbhani, Dist. Parbhani, Maharashtra">ता. परभणी, जि. परभणी, महाराष्ट्र</p>
+                </div>
+            </div>
+            
+            <button class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active" data-mr="मुख्यपृष्ठ" data-en="Home">मुख्यपृष्ठ</a>
+                <a href="about.html" class="nav-link" data-mr="आमच्याबद्दल" data-en="About">आमच्याबद्दल</a>
+                <a href="services.html" class="nav-link" data-mr="सेवा" data-en="Services">सेवा</a>
+                <a href="schemes.html" class="nav-link" data-mr="योजना" data-en="Schemes">योजना</a>
+                <a href="news.html" class="nav-link" data-mr="घोषणा" data-en="News">घोषणा</a>
+                <a href="contact.html" class="nav-link" data-mr="संपर्क" data-en="Contact">संपर्क</a>
+                <button class="lang-toggle" id="langToggle">
+                    <span class="lang-mr">English</span>
+                    <span class="lang-en" style="display: none;">मराठी</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h2 class="hero-title" data-mr="आपल्या ग्रामपंचायतीच्या अधिकृत संकेतस्थळावर स्वागत आहे!" data-en="Welcome to the Official Website of Our Gram Panchayat!">
+                आपल्या ग्रामपंचायतीच्या अधिकृत संकेतस्थळावर स्वागत आहे!
+            </h2>
+            <p class="hero-subtitle" data-mr="पारदर्शक शासन आणि सेवा प्रदान करण्यासाठी वचनबद्ध" data-en="Committed to Transparent Governance and Service Delivery">
+                पारदर्शक शासन आणि सेवा प्रदान करण्यासाठी वचनबद्ध
+            </p>
+            <a href="https://wa.me/918308042362?text=नमस्कार,%20मला%20ग्रामपंचायत%20लोहगाव%20संदर्भात%20तक्रार%20नोंदवायची%20आहे." target="_blank" class="hero-btn">
+                <span data-mr="तक्रार / सूचना नोंदवा" data-en="Register Complaint / Suggestion">तक्रार / सूचना नोंदवा</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Latest News Slider -->
+    <section class="news-slider-section">
+        <div class="container">
+            <h2 class="section-title" data-mr="📢 ताज्या घोषणा" data-en="📢 Latest Announcements">📢 ताज्या घोषणा</h2>
+            <div class="slider-container">
+                <div class="slider" id="newsSlider">
+                    <div class="slide">
+                        <div class="news-card">
+                            <span class="news-badge" data-mr="घोषणा" data-en="Announcement">घोषणा</span>
+                            <p class="news-date">15 जानेवारी 2025</p>
+                            <h3 class="news-title" data-mr="स्वच्छता मोहिम रविवारपासून सुरू होणार आहे" data-en="Cleanliness Drive Starting from Sunday">
+                                स्वच्छता मोहिम रविवारपासून सुरू होणार आहे
+                            </h3>
+                            <p class="news-desc" data-mr="सर्व नागरिकांना सहभागी होण्याचे आवाहन" data-en="All citizens are urged to participate">
+                                सर्व नागरिकांना सहभागी होण्याचे आवाहन
+                            </p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="news-card">
+                            <span class="news-badge" data-mr="घोषणा" data-en="Announcement">घोषणा</span>
+                            <p class="news-date">12 जानेवारी 2025</p>
+                            <h3 class="news-title" data-mr="जलसंधारण योजनेची नवी फेरी पुढील आठवड्यात" data-en="New Phase of Water Conservation Scheme Next Week">
+                                जलसंधारण योजनेची नवी फेरी पुढील आठवड्यात
+                            </h3>
+                            <p class="news-desc" data-mr="पात्र लाभार्थ्यांनी अर्ज करावा" data-en="Eligible beneficiaries should apply">
+                                पात्र लाभार्थ्यांनी अर्ज करावा
+                            </p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="news-card">
+                            <span class="news-badge" data-mr="सूचना" data-en="Notice">सूचना</span>
+                            <p class="news-date">10 जानेवारी 2025</p>
+                            <h3 class="news-title" data-mr="मिळकत कर भरण्याची अंतिम तारीख 31 जानेवारी" data-en="Last Date for Property Tax Payment: January 31">
+                                मिळकत कर भरण्याची अंतिम तारीख 31 जानेवारी
+                            </h3>
+                            <p class="news-desc" data-mr="विलंब शुल्क टाळण्यासाठी लवकर भरणा करा" data-en="Pay early to avoid late fees">
+                                विलंब शुल्क टाळण्यासाठी लवकर भरणा करा
+                            </p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="news-card">
+                            <span class="news-badge" data-mr="कार्यक्रम" data-en="Event">कार्यक्रम</span>
+                            <p class="news-date">8 जानेवारी 2025</p>
+                            <h3 class="news-title" data-mr="गणतंत्र दिन साजरा करण्यासाठी तयारी सुरू" data-en="Preparations Underway for Republic Day Celebration">
+                                गणतंत्र दिन साजरा करण्यासाठी तयारी सुरू
+                            </h3>
+                            <p class="news-desc" data-mr="26 जानेवारी रोजी विशेष कार्यक्रम" data-en="Special program on January 26">
+                                26 जानेवारी रोजी विशेष कार्यक्रम
+                            </p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="news-card">
+                            <span class="news-badge" data-mr="योजना" data-en="Scheme">योजना</span>
+                            <p class="news-date">5 जानेवारी 2025</p>
+                            <h3 class="news-title" data-mr="शौचालय बांधकाम योजनेसाठी अर्ज सुरू" data-en="Applications Open for Toilet Construction Scheme">
+                                शौचालय बांधकाम योजनेसाठी अर्ज सुरू
+                            </h3>
+                            <p class="news-desc" data-mr="पात्र कुटुंबांना आर्थिक मदत उपलब्ध" data-en="Financial assistance available for eligible families">
+                                पात्र कुटुंबांना आर्थिक मदत उपलब्ध
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="quick-links">
+        <div class="container">
+            <h2 class="section-title" data-mr="द्रुत दुवे" data-en="Quick Links">द्रुत दुवे</h2>
+            <div class="cards-grid">
+                <a href="about.html" class="quick-card">
+                    <div class="card-icon">ℹ️</div>
+                    <h3 data-mr="आमच्याबद्दल" data-en="About Us">आमच्याबद्दल</h3>
+                    <p data-mr="ग्रामपंचायत माहिती" data-en="Gram Panchayat Information">ग्रामपंचायत माहिती</p>
+                </a>
+                <a href="schemes.html" class="quick-card">
+                    <div class="card-icon">📋</div>
+                    <h3 data-mr="योजना आणि सेवा" data-en="Schemes & Services">योजना आणि सेवा</h3>
+                    <p data-mr="सरकारी योजनांची माहिती" data-en="Government Schemes Info">सरकारी योजनांची माहिती</p>
+                </a>
+                <a href="https://wa.me/918308042362?text=नमस्कार,%20मला%20ग्रामपंचायत%20लोहगाव%20संदर्भात%20तक्रार%20नोंदवायची%20आहे." target="_blank" class="quick-card">
+                    <div class="card-icon">📝</div>
+                    <h3 data-mr="तक्रार / सूचना" data-en="Complaint / Suggestion">तक्रार / सूचना</h3>
+                    <p data-mr="आपली तक्रार नोंदवा" data-en="Register Your Complaint">आपली तक्रार नोंदवा</p>
+                </a>
+                <a href="contact.html" class="quick-card">
+                    <div class="card-icon">📞</div>
+                    <h3 data-mr="आमच्याशी संपर्क साधा" data-en="Contact Us">आमच्याशी संपर्क साधा</h3>
+                    <p data-mr="कार्यालय माहिती" data-en="Office Information">कार्यालय माहिती</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    <span data-mr="© 2025 ग्रामपंचायत लोहगाव | सर्व हक्क राखीव" data-en="© 2025 Gram Panchayat Lohgaon | All Rights Reserved">
+                        © 2025 ग्रामपंचायत लोहगाव | सर्व हक्क राखीव
+                    </span>
+                </p>
+                <p class="footer-dev">
+                    <span data-mr="वेबसाइट विकसित:" data-en="Website Developed by:">वेबसाइट विकसित:</span>
+                    <strong>Vertex Institute of Technology</strong> | 
+                    <span data-mr="संपर्क:" data-en="Contact:">संपर्क:</span> 8308042362
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-float" id="whatsappFloat">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </div>
+
+    <!-- WhatsApp Chat Popup -->
+    <div class="whatsapp-popup" id="whatsappPopup">
+        <div class="popup-header">
+            <h3 data-mr="ग्रामपंचायत लोहगाव" data-en="Gram Panchayat Lohgaon">ग्रामपंचायत लोहगाव</h3>
+            <button class="popup-close" id="popupClose">✕</button>
+        </div>
+        <div class="popup-body">
+            <p data-mr="नमस्कार 🙏" data-en="Namaste 🙏">नमस्कार 🙏</p>
+            <p data-mr="मी Lohgaon Gram Panchayat चा सहाय्यक आहे." data-en="I am the assistant of Lohgaon Gram Panchayat.">
+                मी Lohgaon Gram Panchayat चा सहाय्यक आहे.
+            </p>
+            <p data-mr="कृपया WhatsApp वर क्लिक करून आपली तक्रार / सूचना पाठवा." data-en="Please click on WhatsApp to send your complaint/suggestion.">
+                कृपया WhatsApp वर क्लिक करून आपली तक्रार / सूचना पाठवा.
+            </p>
+            <a href="https://wa.me/918308042362?text=नमस्कार,%20मला%20ग्रामपंचायत%20लोहगाव%20संदर्भात%20तक्रार%20नोंदवायची%20आहे." target="_blank" class="whatsapp-btn">
+                <span data-mr="WhatsApp वर संदेश पाठवा" data-en="Send Message on WhatsApp">WhatsApp वर संदेश पाठवा</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
